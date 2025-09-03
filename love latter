@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Love Letter untuk Sayangku</title>
+  <style>
+    body {
+      background: #fff5f7;
+      font-family: 'Georgia', serif;
+      color: #4a2c2a;
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      overflow: hidden;
+    }
+    .card {
+      background: #ffffffcc;
+      padding: 30px;
+      border-radius: 20px;
+      max-width: 600px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+      text-align: center;
+      animation: fadeIn 2s ease-in-out;
+      z-index: 2;
+      position: relative;
+    }
+    h1 {
+      color: #d6336c;
+      font-size: 26px;
+    }
+    p {
+      margin: 15px 0;
+      font-size: 18px;
+    }
+    .heart {
+      font-size: 40px;
+      animation: pulse 1.5s infinite;
+      color: #d6336c;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+      100% { transform: scale(1); }
+    }
+    .snowflake {
+      position: absolute;
+      top: -10px;
+      font-size: 20px;
+      color: #d6336c;
+      animation: fall linear infinite;
+      opacity: 0.9;
+    }
+    @keyframes fall {
+      0% { transform: translateY(0) rotate(0deg); }
+      100% { transform: translateY(100vh) rotate(360deg); }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>untuk sayangnya zulfa 🤍</h1>
+    <p>maaf ya sayang, adek tahu sering bikin salah. maaf kalau pernah bikin mas kecewa, pernah bohong walaupun hal kecil sampai bikin mas susah percaya lagi. adek nyesel… tapi juga sangat bersyukur karena sampai sekarang mas masih mau nerima adek dengan segala kesalahan dan kurangnya, yang sering nggak peka dan kurang ngerti kondisi mas selama ini.</p>
+    <p>makasih ya sayang, sudah tetep ada, tetep sabar, mau bertahan, dan tetep sayang sama adek. adek akan terus belajar jadi lebih baik buat mas dan buat hubungan kita. semoga setiap kali ada pertengkaran, kita sama-sama inget momen bahagia waktu hubungan kita lagi baik-baik aja sayang.</p>
+    <p class="heart">❤️</p>
+  </div>
+
+  <!-- musik romantis -->
+  <audio autoplay loop>
+    <source src="https://www.bensound.com/bensound-music/bensound-romantic.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- efek hati jatuh -->
+  <script>
+    function createHeart() {
+      const heart = document.createElement('div');
+      heart.classList.add('snowflake');
+      heart.innerHTML = '❤️';
+      heart.style.left = Math.random() * window.innerWidth + 'px';
+      heart.style.animationDuration = (3 + Math.random() * 5) + 's';
+      heart.style.fontSize = (15 + Math.random() * 25) + 'px';
+      document.body.appendChild(heart);
+
+      setTimeout(() => { heart.remove(); }, 8000);
+    }
+    setInterval(createHeart, 400);
+  </script>
+</body>
+</html>
